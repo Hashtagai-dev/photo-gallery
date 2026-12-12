@@ -1,0 +1,26 @@
+{
+  "name": "photo-gallery",
+  "version": "1.0.0",
+  "kind": "project",
+  "entry": "README.md",
+  "description": "Self-hosted photo and video library like Immich or Google Photos: automatic phone backup without duplicates, a fast timeline of years of photos, albums and sharing, map, search by content (\"beach at sunset\") and by people (face recognition), memories, trash and archive. Spec-driven, with skeleton and questionnaire",
+  "image": "assets/icon.png",
+  "layers": [
+    "backend",
+    "frontend",
+    "api",
+    "data",
+    "infra"
+  ],
+  "stack": [
+    "TypeScript",
+    "Angular or SvelteKit",
+    "NestJS",
+    "PostgreSQL + pgvector",
+    "Python ML service",
+    "S3 or local disk"
+  ],
+  "license": "MIT",
+  "origin": "Hashtag AI (original content)",
+  "reference": "Patterns studied in immich-app/immich, PhotoPrism, LibrePhotos, Google Photos' justified layout write-ups, the EXIF 2.32 spec and OpenAI CLIP / InsightFace docs (no code copied)"
+}
